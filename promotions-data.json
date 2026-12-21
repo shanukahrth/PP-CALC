@@ -67,9 +67,9 @@
           "mrp": 79999,
           "exDisc": 10000,
           "sugMrp": 79999,
-          "sugDisc": 1,
+          "sugDisc": 10000,
           "remarks": "Price has not changed ",
-          "wPrice": null,
+          "wPrice": 63000,
           "freeIssue": "",
           "vat": "Y",
           "supportRetail": 0,
@@ -2401,5 +2401,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-21T05:00:26.906Z"
+  "updatedAt": "2026-12-21T05:01:27.881Z"
 }
