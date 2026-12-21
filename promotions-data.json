@@ -11,9 +11,9 @@
           "soh": null,
           "costOverride": null,
           "mrp": 59999,
-          "exDisc": 16000,
+          "exDisc": 18000,
           "sugMrp": 59999,
-          "sugDisc": 24000,
+          "sugDisc": 18000,
           "remarks": "",
           "wPrice": 39599.1,
           "freeIssue": "",
@@ -29,9 +29,9 @@
           "soh": null,
           "costOverride": null,
           "mrp": 59999,
-          "exDisc": 16000,
+          "exDisc": 20000,
           "sugMrp": 59999,
-          "sugDisc": 18000,
+          "sugDisc": 20000,
           "remarks": "EOL",
           "wPrice": null,
           "freeIssue": "",
@@ -2401,5 +2401,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-21T04:57:40.206Z"
+  "updatedAt": "2026-12-21T04:58:42.035Z"
 }
