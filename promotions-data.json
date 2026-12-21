@@ -9,7 +9,7 @@
           "code": "SLE32E400E",
           "size": 32,
           "soh": null,
-          "costOverride": 24351.197991677436,
+          "costOverride": null,
           "mrp": 59999,
           "exDisc": 16000,
           "sugMrp": 59999,
@@ -31,7 +31,7 @@
           "mrp": 59999,
           "exDisc": 16000,
           "sugMrp": 59999,
-          "sugDisc": 20000,
+          "sugDisc": 18000,
           "remarks": "EOL",
           "wPrice": null,
           "freeIssue": "",
@@ -2401,5 +2401,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-21T04:54:19.045Z"
+  "updatedAt": "2026-12-21T04:57:40.206Z"
 }
